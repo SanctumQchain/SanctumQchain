@@ -4,6 +4,7 @@
 
 Every transfer hides the sender (ring of 16), the receiver (one-time keys, ML-KEM-768 capsules on `sancq1` addresses) and the amount (commitments with range proofs). Argon2id proof of work, no trusted setup, no block signers.
 
+- **Website:** [sanctumchain.network](https://sanctumchain.network)
 - **Code:** [SanctumQchain/sanctum](https://github.com/SanctumQchain/sanctum)
 - **X:** [@sanctum_chain](https://x.com/sanctum_chain)
 - **Telegram:** [t.me/sanctumchain](https://t.me/sanctumchain)
