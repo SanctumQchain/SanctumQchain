@@ -9,4 +9,4 @@ Every transfer hides the sender (ring of 16), the receiver (one-time keys, ML-KE
 - **X:** [@sanctum_chain](https://x.com/sanctum_chain)
 - **Telegram:** [t.me/sanctumchain](https://t.me/sanctumchain)
 
-Testnet today. $SANC is not launched yet: its contract address is posted on X and Telegram first.
+Testnet today. $SANCQ1 is not launched yet: its contract address is posted on X and Telegram first.
